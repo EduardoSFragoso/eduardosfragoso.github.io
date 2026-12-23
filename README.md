@@ -91,6 +91,33 @@ Os caminhos são relativos, então o site também funciona em subcaminho (`usuar
 
 Ao editar textos, mantenha as duas versões (português no HTML e no dicionário `pt`, inglês no dicionário `en`): o HTML é o que aparece sem JavaScript, o dicionário é o que o botão de idioma usa.
 
+## Atualizar os screenshots
+
+São quatro arquivos e eles mudam uma vez por ano, então não vale um script no repositório: o comando abaixo (Chrome em modo headless) reproduz exatamente os arquivos que estão aqui, em 1440×900 com fator 2.
+
+```bash
+"C:\Program Files\Google\Chrome\Application\chrome.exe" \
+  --headless=new --hide-scrollbars --force-device-scale-factor=2 \
+  --window-size=1440,900 --virtual-time-budget=15000 \
+  --screenshot="assets/img/ragnarok-atlas.png" \
+  "https://eduardosfragoso.github.io/ragnarok_atlas/"
+```
+
+Depois converta o PNG para os dois formatos servidos pelo `<picture>`:
+
+```bash
+ffmpeg -i ragnarok-atlas.png -vf scale=1440:-2 -c:v libwebp -quality 82 assets/img/ragnarok-atlas.webp
+ffmpeg -i ragnarok-atlas.png -vf scale=1440:-2 -q:v 4 assets/img/ragnarok-atlas.jpg
+```
+
+Duas particularidades: o Campeões Favoritos redireciona a raiz para o login, então a captura usa a rota `#/champion/Annie`; e o `og.jpg` vem de uma captura da própria página em 1200×630.
+
+```bash
+"...chrome.exe" --headless=new --hide-scrollbars --force-device-scale-factor=2 \
+  --window-size=1200,630 --virtual-time-budget=15000 \
+  --screenshot="og.png" "https://eduardosfragoso.github.io/"
+```
+
 ## Licença
 
 [MIT](LICENSE) para o código. Os projetos apresentados têm seus próprios repositórios e licenças. Inter e JetBrains Mono são distribuídas sob a SIL Open Font License.
