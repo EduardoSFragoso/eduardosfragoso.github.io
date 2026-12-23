@@ -1,0 +1,19 @@
+{
+  "name": "personal-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfólio estático de Eduardo Fragoso — HTML, CSS e JavaScript sem build.",
+  "license": "MIT",
+  "scripts": {
+    "serve": "python -m http.server 4321",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint:html": "html-validate \"*.html\"",
+    "lint:links": "lychee --no-progress --accept \"200..299,429\" \"./*.html\"",
+    "test": "npm run format:check && npm run lint:html"
+  },
+  "devDependencies": {
+    "html-validate": "^9.7.1",
+    "prettier": "^3.6.2"
+  }
+}

@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Eduardo Fragoso — Desenvolvedor Backend &amp; Full-Stack</title>
+    <meta
+      name="description"
+      content="Portfólio de Eduardo Fragoso: aplicações de ponta a ponta em Java, TypeScript e Python — de APIs em produção a guias de jogo com dados reais."
+    />
+    <meta name="theme-color" content="#08090b" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Eduardo Fragoso — Desenvolvedor Backend &amp; Full-Stack" />
+    <meta
+      property="og:description"
+      content="Aplicações de ponta a ponta em Java, TypeScript e Python — de APIs em produção a guias de jogo com dados reais."
+    />
+    <meta property="og:url" content="https://eduardosfragoso.github.io/" />
+    <meta property="og:site_name" content="Eduardo Fragoso" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:image" content="https://eduardosfragoso.github.io/assets/img/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Portfólio de Eduardo Fragoso: nome, função e a lista de projetos em produção."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Eduardo Fragoso — Desenvolvedor Backend &amp; Full-Stack" />
+    <meta
+      name="twitter:description"
+      content="Aplicações de ponta a ponta em Java, TypeScript e Python — de APIs em produção a guias de jogo com dados reais."
+    />
+    <meta name="twitter:image" content="https://eduardosfragoso.github.io/assets/img/og.jpg" />
+    <meta name="author" content="Eduardo Fragoso" />
+    <link rel="canonical" href="https://eduardosfragoso.github.io/" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Eduardo Fragoso",
+        "jobTitle": "Desenvolvedor backend e full-stack",
+        "url": "https://eduardosfragoso.github.io/",
+        "sameAs": ["https://github.com/EduardoSFragoso"],
+        "knowsAbout": ["Java", "Spring Boot", "TypeScript", "Angular", "Python", "PostgreSQL", "Cloudflare Workers"]
+      }
+    </script>
+    <link rel="preload" href="assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/jetbrains-mono-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script>
+      document.documentElement.classList.add("js");
+      try {
+        var t = localStorage.getItem("ef-theme");
+        if (t) document.documentElement.dataset.theme = t;
+        var l = localStorage.getItem("ef-lang");
+        if (l) document.documentElement.lang = l === "en" ? "en" : "pt-BR";
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#projetos" data-i18n="a11y.skip">Pular para os projetos</a>
+
+    <header class="nav" id="nav">
+      <div class="wrap nav-inner">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">EF</span>
+          <span class="brand-text">Eduardo Fragoso</span>
+          <span class="visually-hidden">&mdash; início</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Seções">
+          <a href="#projetos" data-i18n="nav.projects">Projetos</a>
+          <a href="#outros" data-i18n="nav.others">Outros</a>
+          <a href="#sobre" data-i18n="nav.about">Sobre</a>
+          <a href="#contato" data-i18n="nav.contact">Contato</a>
+        </nav>
+
+        <div class="nav-tools">
+          <button class="icon-btn lang-btn" id="lang" type="button" title="English / Português">
+            <span class="lang-current">EN</span>
+            <span class="visually-hidden" data-i18n="a11y.lang">mudar idioma</span>
+          </button>
+          <button class="icon-btn" id="theme" type="button" aria-label="Alternar tema claro e escuro" title="Tema">
+            <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.2" />
+              <path
+                d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"
+              />
+            </svg>
+            <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" />
+            </svg>
+          </button>
+          <a
+            class="btn btn-sm nav-cta"
+            href="https://github.com/EduardoSFragoso"
+            target="_blank"
+            rel="noopener"
+            aria-label="GitHub"
+          >
+            <svg class="i-gh" viewBox="0 0 16 16" aria-hidden="true">
+              <path
+                d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A7.99 7.99 0 0 0 16 8c0-4.42-3.58-8-8-8Z"
+              />
+            </svg>
+            <span class="nav-cta-label">GitHub</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="wrap hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow reveal">
+              <span class="dot" aria-hidden="true"></span><span data-i18n="hero.eyebrow">Portfólio · 2026</span>
+            </p>
+            <h1 class="reveal">
+              <span data-i18n="hero.title">Eduardo Fragoso</span>
+              <span class="h1-sub" data-i18n="hero.role">Desenvolvedor backend &amp; full-stack</span>
+            </h1>
+            <p class="lead reveal" data-i18n="hero.lead">
+              Construo aplicações de ponta a ponta: APIs em Java e Python, interfaces em TypeScript e ferramentas que
+              rodam de verdade — com deploy, dados reais e documentação que outra pessoa consegue seguir.
+            </p>
+            <div class="hero-actions reveal">
+              <a class="btn btn-primary" href="#projetos" data-i18n="hero.cta1">Ver projetos</a>
+              <a
+                class="btn"
+                href="https://github.com/EduardoSFragoso"
+                target="_blank"
+                rel="noopener"
+                data-i18n="hero.cta2"
+                >Abrir GitHub</a
+              >
+            </div>
+            <dl class="hero-stats reveal">
+              <div>
+                <dt data-i18n="hero.stat1.k">No ar</dt>
+                <dd>4</dd>
+              </div>
+              <div>
+                <dt data-i18n="hero.stat2.k">Linguagens</dt>
+                <dd>Java · TS · Python</dd>
+              </div>
+              <div>
+                <dt data-i18n="hero.stat3.k">Base</dt>
+                <dd data-i18n="hero.stat3.v">Brasil</dd>
+              </div>
+            </dl>
+          </div>
+
+          <aside class="hero-panel reveal" aria-label="Projetos em produção">
+            <div class="panel-head">
+              <span class="panel-path">~/projetos <span class="panel-branch">main</span></span>
+              <span class="panel-live"
+                ><span class="pulse" aria-hidden="true"></span><span data-i18n="panel.live">no ar</span></span
+              >
+            </div>
+            <ul class="panel-list">
+              <li>
+                <span class="lang-dot ts" aria-hidden="true"></span><span>albion_market_bot</span
+                ><span class="panel-tag">TypeScript</span>
+              </li>
+              <li>
+                <span class="lang-dot js" aria-hidden="true"></span><span>ragnarok_atlas</span
+                ><span class="panel-tag">JavaScript</span>
+              </li>
+              <li>
+                <span class="lang-dot java" aria-hidden="true"></span><span>campeao_favorito</span
+                ><span class="panel-tag">Java</span>
+              </li>
+              <li>
+                <span class="lang-dot js" aria-hidden="true"></span><span>lista-de-jogos</span
+                ><span class="panel-tag">Node</span>
+              </li>
+              <li>
+                <span class="lang-dot py" aria-hidden="true"></span><span>laro_mvp_tracker</span
+                ><span class="panel-tag">Python</span>
+              </li>
+            </ul>
+            <div class="panel-foot" data-i18n="panel.foot">4 sites em produção · 1 bot · tudo aberto</div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="projetos">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <p class="eyebrow">
+              <span class="num">01</span><span data-i18n="projects.eyebrow">Projetos em destaque</span>
+            </p>
+            <h2 data-i18n="projects.title">Quatro sistemas que estão no ar</h2>
+            <p class="section-sub" data-i18n="projects.sub">
+              Cada um resolve um problema que eu tinha — e todos rodam em produção, com dados reais e código aberto.
+            </p>
+          </header>
+
+          <article class="project reveal">
+            <a
+              class="shot"
+              href="https://albion-market-web.pages.dev"
+              target="_blank"
+              rel="noopener"
+              aria-label="Abrir Albion Market Tools"
+            >
+              <div class="shot-bar">
+                <span class="shot-dots" aria-hidden="true"><i></i><i></i><i></i></span
+                ><span class="shot-url">albion-market-web.pages.dev</span>
+              </div>
+              <picture>
+                <source srcset="assets/img/albion-market.webp" type="image/webp" />
+                <img
+                  src="assets/img/albion-market.jpg"
+                  alt="Tela do Albion Market Tools com a aba Oportunidades e a tabela de lucro líquido por item"
+                  width="1440"
+                  height="900"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </a>
+            <div class="project-body">
+              <p class="project-meta"><span class="badge">2026</span> TypeScript · Cloudflare · Go</p>
+              <h3>Albion Market Tools</h3>
+              <p class="project-lead" data-i18n="p.albion.desc">
+                Ferramentas de mercado para Albion Online com preços reais: custo de craft, arbitragem entre cidades,
+                encantamento, refino, facção e fundição. Um único monorepo TypeScript alimenta o site, o bot do Discord
+                e o app desktop.
+              </p>
+              <ul class="bullets">
+                <li data-i18n="p.albion.b1">
+                  Site, bot e app desktop compartilham o mesmo núcleo de cálculo (<code>@albion/core</code>)
+                </li>
+                <li data-i18n="p.albion.b2">
+                  Preços ao vivo do Albion Online Data Project, com cache de sessão e rate limit próprios
+                </li>
+                <li data-i18n="p.albion.b3">
+                  Bot do Discord com 9 comandos rodando na Cloudflare Workers, dentro do free tier
+                </li>
+                <li data-i18n="p.albion.b4">Release do app Windows com checksum SHA-256 e atestado de procedência</li>
+              </ul>
+              <ul class="chips">
+                <li>TypeScript</li>
+                <li>Svelte</li>
+                <li>Cloudflare Workers</li>
+                <li>Go</li>
+                <li>Discord API</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  class="btn btn-primary btn-sm"
+                  href="https://albion-market-web.pages.dev"
+                  target="_blank"
+                  rel="noopener"
+                  data-i18n="link.live"
+                  >Ver ao vivo</a
+                >
+                <a
+                  class="btn btn-sm"
+                  href="https://github.com/EduardoSFragoso/albion_market_bot"
+                  target="_blank"
+                  rel="noopener"
+                  data-i18n="link.code"
+                  >Código</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <a
+              class="shot"
+              href="https://eduardosfragoso.github.io/ragnarok_atlas/"
+              target="_blank"
+              rel="noopener"
+              aria-label="Abrir Ragnarök Atlas"
+            >
+              <div class="shot-bar">
+                <span class="shot-dots" aria-hidden="true"><i></i><i></i><i></i></span
+                ><span class="shot-url">eduardosfragoso.github.io/ragnarok_atlas</span>
+              </div>
+              <picture>
+                <source srcset="assets/img/ragnarok-atlas.webp" type="image/webp" />
+                <img
+                  src="assets/img/ragnarok-atlas.jpg"
+                  alt="Página inicial do Ragnarök Atlas com a navegação lateral e os cartões de seções"
+                  width="1440"
+                  height="900"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </a>
+            <div class="project-body">
+              <p class="project-meta"><span class="badge">2026</span> JavaScript · Python · GitHub Pages</p>
+              <h3>Ragnarök Atlas</h3>
+              <p class="project-lead" data-i18n="p.atlas.desc">
+                Guia comunitário em português para Ragnarok Online LATAM: equipamentos por episódio, encantamentos,
+                custos, materiais, reforma de armas, grau e refinamento — com calculadoras que rodam no navegador.
+              </p>
+              <ul class="bullets">
+                <li data-i18n="p.atlas.b1">
+                  HTML, CSS e JavaScript puros, sem etapa de build: o site lê os dados direto de JSON
+                </li>
+                <li data-i18n="p.atlas.b2">
+                  Calculadoras 100% no cliente — nada do que você digita é enviado ou salvo
+                </li>
+                <li data-i18n="p.atlas.b3">
+                  Scripts em Python mantêm dados e ícones em sincronia com as fontes do jogo
+                </li>
+                <li data-i18n="p.atlas.b4">Temas claro e escuro, busca global e navegação episódio a episódio</li>
+              </ul>
+              <ul class="chips">
+                <li>JavaScript</li>
+                <li>HTML/CSS</li>
+                <li>Python</li>
+                <li>JSON</li>
+                <li>GitHub Pages</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  class="btn btn-primary btn-sm"
+                  href="https://eduardosfragoso.github.io/ragnarok_atlas/"
+                  target="_blank"
+                  rel="noopener"
+                  data-i18n="link.live"
+                  >Ver ao vivo</a
+                >
+                <a
+                  class="btn btn-sm"
+                  href="https://github.com/EduardoSFragoso/ragnarok_atlas"
+                  target="_blank"
+                  rel="noopener"
+                  data-i18n="link.code"
+                  >Código</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <a
+              class="shot"
+              href="https://eduardosfragoso.github.io/campeao_favorito/"
+              target="_blank"
+              rel="noopener"
+              aria-label="Abrir Campeões Favoritos"
+            >
+              <div class="shot-bar">
+                <span class="shot-dots" aria-hidden="true"><i></i><i></i><i></i></span
+                ><span class="shot-url">eduardosfragoso.github.io/campeao_favorito</span>
+              </div>
+              <picture>
+                <source srcset="assets/img/campeao-favorito.webp" type="image/webp" />
+                <img
+                  src="assets/img/campeao-favorito.jpg"
+                  alt="Página de detalhe da campeã Annie no Campeões Favoritos, com splashart, lore e habilidades"
+                  width="1440"
+                  height="900"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </a>
+            <div class="project-body">
+              <p class="project-meta"><span class="badge">2026</span> Java · Angular · Spring Boot</p>
+              <h3>Campeões Favoritos</h3>
+              <p class="project-lead" data-i18n="p.campeao.desc">
+                Explorador de campeões de League of Legends com splasharts, lore e habilidades, login próprio, favoritos
+                e busca de invocador com dados ao vivo da Riot API.
+              </p>
+              <ul class="bullets">
+                <li data-i18n="p.campeao.b1">
+                  Frontend Angular 22 no GitHub Pages consumindo uma API Spring Boot 4 hospedada em VM Oracle Cloud
+                </li>
+                <li data-i18n="p.campeao.b2">Login com JWT e PostgreSQL serverless na Neon</li>
+                <li data-i18n="p.campeao.b3">
+                  Deploy completo com nginx, TLS e systemd — documentado passo a passo no repositório
+                </li>
+                <li data-i18n="p.campeao.b4">
+                  Splasharts e conteúdo estático vêm do Data Dragon, sem gastar cota da Riot API
+                </li>
+              </ul>
+              <ul class="chips">
+                <li>Java 25</li>
+                <li>Spring Boot 4</li>
+                <li>Angular 22</li>
+                <li>PostgreSQL</li>
+                <li>JWT</li>
+                <li>Riot API</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  class="btn btn-primary btn-sm"
+                  href="https://eduardosfragoso.github.io/campeao_favorito/"
+                  target="_blank"
+                  rel="noopener"
+                  data-i18n="link.live"
+                  >Ver ao vivo</a
+                >
+                <a
+                  class="btn btn-sm"
+                  href="https://github.com/EduardoSFragoso/campeao_favorito"
+                  target="_blank"
+                  rel="noopener"
+                  data-i18n="link.code"
+                  >Código</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <a
+              class="shot"
+              href="https://eduardosfragoso.github.io/lista-de-jogos/"
+              target="_blank"
+              rel="noopener"
+              aria-label="Abrir Lista de Jogos"
+            >
+              <div class="shot-bar">
+                <span class="shot-dots" aria-hidden="true"><i></i><i></i><i></i></span
+                ><span class="shot-url">eduardosfragoso.github.io/lista-de-jogos</span>
+              </div>
+              <picture>
+                <source srcset="assets/img/lista-de-jogos.webp" type="image/webp" />
+                <img
+                  src="assets/img/lista-de-jogos.jpg"
+                  alt="Lista de Jogos em tema neon com busca, índice alfabético e cartões de jogos"
+                  width="1440"
+                  height="900"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </a>
+            <div class="project-body">
+              <p class="project-meta"><span class="badge">2025</span> JavaScript · Cloudflare · PostgreSQL</p>
+              <h3>Lista de Jogos</h3>
+              <p class="project-lead" data-i18n="p.lista.desc">
+                Uma lista viva dos 364 jogos que já joguei, com notas e reviews, capas encontradas automaticamente,
+                índice alfabético e tema neon — bilíngue em português e inglês.
+              </p>
+              <ul class="bullets">
+                <li data-i18n="p.lista.b1">
+                  Front estático no Pages conversando com uma API REST na Cloudflare Workers
+                </li>
+                <li data-i18n="p.lista.b2">PostgreSQL na Neon, com seed gerado a partir do JSON do projeto</li>
+                <li data-i18n="p.lista.b3">Pipeline que caça capas em seis fontes diferentes e gera as miniaturas</li>
+                <li data-i18n="p.lista.b4">CI com ESLint, Prettier, Stylelint e testes a cada push</li>
+              </ul>
+              <ul class="chips">
+                <li>JavaScript</li>
+                <li>Cloudflare Workers</li>
+                <li>PostgreSQL</li>
+                <li>Neon</li>
+                <li>GitHub Actions</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  class="btn btn-primary btn-sm"
+                  href="https://eduardosfragoso.github.io/lista-de-jogos/"
+                  target="_blank"
+                  rel="noopener"
+                  data-i18n="link.live"
+                  >Ver ao vivo</a
+                >
+                <a
+                  class="btn btn-sm"
+                  href="https://github.com/EduardoSFragoso/lista-de-jogos"
+                  target="_blank"
+                  rel="noopener"
+                  data-i18n="link.code"
+                  >Código</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="outros">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <p class="eyebrow"><span class="num">02</span><span data-i18n="others.eyebrow">Também construí</span></p>
+            <h2 data-i18n="others.title">Bots, APIs e experimentos</h2>
+            <p class="section-sub" data-i18n="others.sub">
+              Projetos menores que continuam rodando, ou que me ensinaram algo que uso todos os dias.
+            </p>
+          </header>
+
+          <div class="grid-others">
+            <article class="mini reveal">
+              <p class="mini-kicker"><span class="lang-dot py" aria-hidden="true"></span>Python · Discord</p>
+              <h3>Laro MVP Tracker</h3>
+              <p data-i18n="o.laro.desc">
+                Bot de Discord que rastreia MVPs do Ragnarok Online LATAM: tabela de respawn em tempo real, apelidos em
+                inglês e português, aviso de WoE e configuração por servidor.
+              </p>
+              <a
+                class="mini-link"
+                href="https://github.com/EduardoSFragoso/laro_mvp_tracker"
+                target="_blank"
+                rel="noopener"
+                ><span data-i18n="link.repo">Repositório</span> <span aria-hidden="true">↗</span></a
+              >
+            </article>
+
+            <article class="mini reveal">
+              <p class="mini-kicker"><span class="lang-dot kotlin" aria-hidden="true"></span>Kotlin · Java · Angular</p>
+              <h3>Bankline</h3>
+              <p data-i18n="o.bank.desc">
+                Estudo de caso full-stack de conta bancária: app Android em Kotlin, API REST em Spring Boot e interface
+                web em Angular.
+              </p>
+              <a class="mini-link" href="https://github.com/EduardoSFragoso/bankline-api" target="_blank" rel="noopener"
+                ><span data-i18n="link.repo">Repositório</span> <span aria-hidden="true">↗</span></a
+              >
+            </article>
+
+            <article class="mini reveal">
+              <p class="mini-kicker"><span class="lang-dot java" aria-hidden="true"></span>Java · Spring</p>
+              <h3>Cities API</h3>
+              <p data-i18n="o.cities.desc">
+                API REST para consulta de cidades e estados, construída com Spring Boot e persistência relacional.
+              </p>
+              <a class="mini-link" href="https://github.com/EduardoSFragoso/cities-api" target="_blank" rel="noopener"
+                ><span data-i18n="link.repo">Repositório</span> <span aria-hidden="true">↗</span></a
+              >
+            </article>
+
+            <article class="mini reveal">
+              <p class="mini-kicker"><span class="lang-dot react" aria-hidden="true"></span>React · API</p>
+              <h3>GitHub API</h3>
+              <p data-i18n="o.react.desc">
+                Interface totalmente componentizada em React consumindo a API do GitHub — um exercício de composição,
+                estado e requisições.
+              </p>
+              <a
+                class="mini-link"
+                href="https://github.com/EduardoSFragoso/dio_github_api"
+                target="_blank"
+                rel="noopener"
+                ><span data-i18n="link.repo">Repositório</span> <span aria-hidden="true">↗</span></a
+              >
+            </article>
+
+            <article class="mini reveal">
+              <p class="mini-kicker"><span class="lang-dot java" aria-hidden="true"></span>Java · Padrões</p>
+              <h3>Padrões de projeto</h3>
+              <p data-i18n="o.patterns.desc">
+                Implementações dos padrões de projeto do GoF em Java puro e em Spring, com exemplos comentados de cada
+                um.
+              </p>
+              <a
+                class="mini-link"
+                href="https://github.com/EduardoSFragoso/lab_padroes_projeto_spring"
+                target="_blank"
+                rel="noopener"
+                ><span data-i18n="link.repo">Repositório</span> <span aria-hidden="true">↗</span></a
+              >
+            </article>
+
+            <article class="mini reveal">
+              <p class="mini-kicker"><span class="lang-dot md" aria-hidden="true"></span>Markdown · Discord</p>
+              <h3>Discord Docs</h3>
+              <p data-i18n="o.docs.desc">
+                Documentação e templates do bot YAGPDB: sistema de leveling com XP e cargos, menu de reação e loja de
+                mídia, além dos assets usados nos comandos.
+              </p>
+              <a class="mini-link" href="https://github.com/EduardoSFragoso/discord-docs" target="_blank" rel="noopener"
+                ><span data-i18n="link.repo">Repositório</span> <span aria-hidden="true">↗</span></a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="sobre">
+        <div class="wrap about">
+          <div class="about-copy reveal">
+            <p class="eyebrow"><span class="num">03</span><span data-i18n="about.eyebrow">Sobre</span></p>
+            <h2 data-i18n="about.title">Gosto de software que termina em produção</h2>
+            <p data-i18n="about.p1">
+              Sou desenvolvedor e construo software de ponta a ponta — do banco de dados à interface, do primeiro commit
+              ao deploy. Meus projetos favoritos começam com um problema que eu mesmo tenho: o preço de um item num
+              jogo, um guia que ninguém tinha organizado, uma lista que eu queria manter.
+            </p>
+            <p data-i18n="about.p2">
+              O que me interessa é o meio do caminho: modelar dados que aguentam uso real, escrever APIs que fazem uma
+              coisa bem-feita, e deixar tudo documentado para que outra pessoa — ou eu, seis meses depois — consiga
+              continuar.
+            </p>
+            <p data-i18n="about.p3">
+              Fora do código, jogo Ragnarok e Albion Online, acompanho League of Legends e mantenho uma lista
+              teimosamente atualizada de tudo o que já joguei.
+            </p>
+            <div class="about-actions">
+              <a
+                class="btn btn-sm"
+                href="https://github.com/EduardoSFragoso?tab=repositories"
+                target="_blank"
+                rel="noopener"
+                data-i18n="about.cta"
+                >Todos os repositórios</a
+              >
+            </div>
+          </div>
+
+          <div class="stack reveal">
+            <p class="eyebrow"><span data-i18n="stack.eyebrow">Stack do dia a dia</span></p>
+            <div class="stack-group">
+              <h3 data-i18n="stack.backend">Backend</h3>
+              <ul class="chips">
+                <li>Java</li>
+                <li>Spring Boot</li>
+                <li>Python</li>
+                <li>Node.js</li>
+                <li>REST</li>
+                <li>JWT</li>
+              </ul>
+            </div>
+            <div class="stack-group">
+              <h3 data-i18n="stack.frontend">Frontend</h3>
+              <ul class="chips">
+                <li>TypeScript</li>
+                <li>Angular</li>
+                <li>React</li>
+                <li>Svelte</li>
+                <li>HTML/CSS</li>
+                <li>Tailwind</li>
+              </ul>
+            </div>
+            <div class="stack-group">
+              <h3 data-i18n="stack.data">Dados &amp; infra</h3>
+              <ul class="chips">
+                <li>PostgreSQL</li>
+                <li>Neon</li>
+                <li>Cloudflare Workers</li>
+                <li>Docker</li>
+                <li>nginx</li>
+                <li>Linux</li>
+              </ul>
+            </div>
+            <div class="stack-group">
+              <h3 data-i18n="stack.tools">Ferramentas</h3>
+              <ul class="chips">
+                <li>Git</li>
+                <li>GitHub Actions</li>
+                <li>Vite</li>
+                <li>Maven</li>
+                <li>Postman</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contato">
+        <div class="wrap">
+          <div class="contact reveal">
+            <div class="contact-copy">
+              <p class="eyebrow"><span class="num">04</span><span data-i18n="contact.eyebrow">Contato</span></p>
+              <h2 data-i18n="contact.title">Vamos trocar uma ideia</h2>
+              <p data-i18n="contact.text">
+                Aberto a conversas sobre backend, automações e ferramentas de dados — ou sobre qual jogo vale a pena
+                jogar em 2026.
+              </p>
+            </div>
+            <div class="contact-actions">
+              <a
+                class="contact-link is-accent"
+                href="https://github.com/EduardoSFragoso"
+                target="_blank"
+                rel="noopener"
+              >
+                <span data-i18n="contact.github">GitHub</span>
+                <span class="contact-value">EduardoSFragoso <span aria-hidden="true">↗</span></span>
+              </a>
+              <!-- Para adicionar e-mail ou LinkedIn, descomente e preencha os links abaixo.
+          <a class="contact-link" href="mailto:SEU_EMAIL">
+            <span>E-mail</span>
+            <span class="contact-value">seu@email.com <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="contact-link" href="https://www.linkedin.com/in/SEU_PERFIL/">
+            <span>LinkedIn</span>
+            <span class="contact-value">/in/SEU_PERFIL <span aria-hidden="true">↗</span></span>
+          </a>
+          -->
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <p data-i18n="footer.left">
+          © <span id="year">2026</span> Eduardo Fragoso. Feito à mão em HTML, CSS e JavaScript.
+        </p>
+        <p class="footer-right"><a href="#top" data-i18n="footer.top">Voltar ao topo ↑</a></p>
+      </div>
+    </footer>
+
+    <script src="assets/js/site.js" defer></script>
+  </body>
+</html>
